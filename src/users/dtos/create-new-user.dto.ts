@@ -22,6 +22,9 @@ export class CreateNewUserDto {
   @IsNotEmpty()
   name?: string;
   @IsNotEmpty()
-  @IsEnum(UserType)
+  @IsEnum(UserType, {
+    message: `role must be one of: ${Object.values(UserType).join(', ')}`,
+  })
   role: UserType;
+
 }

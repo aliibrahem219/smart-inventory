@@ -1,5 +1,6 @@
 export enum UserType {
   ADMIN = 'admin',
   OWNER = 'owner',
-  WORKER = "worker"
+  WAREHOUSE_MANAGER = 'warehouse_manager',
+  WORKER = 'worker',
 }
